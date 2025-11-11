@@ -510,35 +510,34 @@ Login Methods:
 
 ---
 
-### P1 - Should Have (Soon After MVP)
+### P1 - Should Have (MVP)
 
-- [ ] Pinned messages - **NEW**
-- [ ] Enhanced search with filters - **NEW**
-- [ ] User presence (online/offline) - **NEW**
-- [ ] Message scheduling - **NEW**
-- [x] Rich formatting (bold/italic/code) (Flotilla: ⚠️ partial)
-- [ ] Keyboard shortcuts - **NEW**
+- [ ] Enhanced search with filters - ⭐ **PRIORITY**
+- [x] Rich formatting (bold/italic/code) (Flotilla: ⚠️ partial - needs enhancement)
+- [ ] Keyboard shortcuts (Cmd+F, Cmd+K) - **NEW**
 - [ ] Unread message counts - **NEW**
-- [ ] Archive channels - **NEW**
-- [ ] Notification preferences per channel - **ENHANCE**
+- [ ] Draft message saving - **NEW**
 
 ---
 
 ### P2 - Nice to Have (Post-Launch)
 
-- [ ] Typing indicators - **NEW**
-- [ ] Read receipts (opt-in) - **NEW**
-- [ ] Full-text search indexing - **NEW**
+- [ ] Pinned messages - **NEW**
+- [ ] User presence (online/offline) - **NEW**
+- [ ] Message scheduling - **NEW**
 - [ ] Channel categories/folders - **NEW**
 - [ ] Star/bookmark messages - **NEW**
 - [ ] Custom emoji upload - **NEW**
-- [ ] Message templates - **NEW**
-- [ ] Status messages - **NEW**
+- [ ] Full-text search indexing (with persistence) - **NEW**
+- [ ] Archive channels - **NEW**
+- [ ] Notification preferences per channel - **ENHANCE**
 
 ---
 
 ### P3 - Future Ideas
 
+- [ ] Typing indicators
+- [ ] Read receipts (opt-in)
 - [ ] Voice messages
 - [ ] Video/audio calls (WebRTC)
 - [ ] Screen sharing
